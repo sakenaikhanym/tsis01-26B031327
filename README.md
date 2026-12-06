@@ -6,7 +6,7 @@ Aikhanym Saken, student ID 26B031327, KBTU. Course: CSCI2208 Software Engineerin
 ## Links
 - Website: https://26b031327.freedev.app
 - Repository: https://github.com/sakenaikhanym/tsis01-26B031327
-- Vibe-coding platform: Bolt.new (project URL: to be added)
+- Vibe-coding platform: Claude (claude.ai)
 
 ## Scope
 Static trilingual (kk / ru / en) personal website with eight content sections, responsive layout and a privacy statement. No login, no backend.

@@ -1,4 +1,7 @@
-URL: https://
+URL: https://26b031327.freedev.app
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required
 Known limitations:
+- Kazakh and Russian text is loaded by JavaScript; without JavaScript only English fallback text is visible.
+- Free InfinityFree hosting may be temporarily unreachable.
+- Firefox and desktop Chrome were not tested manually (Chromium was tested automatically).

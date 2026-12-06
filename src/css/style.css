@@ -1,6 +1,6 @@
 :root{
   color-scheme:light;
-  --bg:#fbeaee;--bg2:#fff6f8;--fg:#4a2a35;--muted:#86606d;
+  --bg:#fbeaee;--bg2:#fff6f8;--fg:#4a2a35;--muted:#7a5463;
   --card:#fffafb;--soft:#fbe3ea;--line:#f0ccd6;
   --rose:#d98ba0;--deep:#a63d5f;--btn:#b8466a;
   --serif:"Didot","Bodoni 72","Playfair Display","Iowan Old Style",Georgia,"Times New Roman",serif;
@@ -14,10 +14,10 @@ a{color:var(--deep)}
 
 /* header */
 .top{position:sticky;top:0;z-index:10;background:rgba(255,250,251,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.bar{max-width:1080px;margin:0 auto;padding:.7rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.2rem}
+.bar{max-width:1280px;margin:0 auto;padding:.7rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.2rem}
 .brand{font-family:var(--serif);font-size:1.4rem;font-style:italic;text-decoration:none;color:var(--deep);white-space:nowrap}
 nav{display:flex;flex-wrap:wrap;gap:.1rem .2rem;flex:1;justify-content:center}
-nav a{text-decoration:none;color:var(--muted);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;padding:.35rem .5rem;border-radius:999px;transition:color .2s,background .2s}
+nav a{text-decoration:none;color:var(--muted);font-size:.86rem;letter-spacing:.01em;padding:.35rem .45rem;border-radius:999px;transition:color .2s,background .2s}
 nav a:hover,nav a.active{color:var(--deep);background:var(--soft)}
 .langs{display:flex;gap:.15rem;border:1px solid var(--line);padding:.15rem;border-radius:999px;background:var(--card)}
 .langs button,.menu-btn{font:inherit;font-size:.8rem;font-weight:600;letter-spacing:.05em;padding:.28rem .7rem;border:0;background:transparent;color:var(--fg);border-radius:999px;cursor:pointer}
@@ -71,6 +71,12 @@ img{max-width:100%;height:auto}
 .js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.card{transition:none}}
 
+@media (max-width:1100px){
+  .menu-btn{display:inline-block}
+  nav{display:none;flex-basis:100%;flex-direction:column;order:5;justify-content:flex-start}
+  nav.open{display:flex}
+  .langs{margin-left:auto}
+}
 @media (max-width:760px){
   body{font-size:16px}
   .hero{grid-template-columns:1fr;text-align:center;justify-items:center;padding:2rem 1.3rem;gap:1.2rem}

@@ -1,2 +1,3 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/sakenaikhanym/tsis01-26B031327
+Vibe-coding platform: Claude (claude.ai), model Claude Sonnet 5.5
+Public website: https://26b031327.freedev.app
