@@ -16,7 +16,7 @@ Run by the AI assistant with a scripted Chromium browser (Playwright) against th
 
 ## Manual user testing
 - The author tested the deployed site at https://26b031327.freedev.app in Safari on macOS and Safari on iPhone: language buttons, navigation, links, mobile layout, Kazakh and Cyrillic letters (T-01..T-05, T-10, T-12, T-14).
-- A classmate also opened the site and looked at it (user test with another person). Their comments: ⟦author: write in one sentence what the classmate said or noticed⟧
+- A classmate also opened the deployed site and looked at it (user test with another person). The author did not write down their comments, so no specific feedback or defects from this test are reported.
 
 ## Defects and corrections
 | Defect | Found by | Correction |
