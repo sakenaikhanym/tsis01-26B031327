@@ -1,0 +1,8 @@
+flowchart LR
+  V([Visitor]) --> UC1[Read personal information]
+  V --> UC2[Switch language KK / RU / EN]
+  V --> UC3[Navigate sections]
+  V --> UC4[Open contact links]
+  O([Owner]) --> UC5[Edit translations and content]
+  O --> UC6[Upload release to InfinityFree]
+  UC2 -. includes .-> UC7[Persist choice in browser]

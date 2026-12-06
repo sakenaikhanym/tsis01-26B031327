@@ -1,0 +1,11 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant A as app.js
+  participant D as i18n.js dictionary
+  V->>B: click lang-ru
+  B->>A: click event
+  A->>D: read dictionary for ru
+  A->>B: set html lang, title, meta, text, alt
+  A->>B: store lang in localStorage (try/catch)
+  B-->>V: page shown in Russian

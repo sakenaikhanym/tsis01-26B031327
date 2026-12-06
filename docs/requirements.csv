@@ -1,0 +1,32 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between Kazakh Russian and English on every main page,high,1
+FR-02,FR,,Site shows an introduction with the owner's name and short description,high,1
+FR-03,FR,,Site presents education: KBTU major and previous high school,high,1
+FR-04,FR,,Site lists completed subjects with accurate descriptions,medium,1
+FR-05,FR,,Site presents interests achievements and extracurricular activities,medium,1
+FR-06,FR,,Site shows projects with links only to safe public resources,medium,2
+FR-07,FR,,Site presents future study and career plans,medium,2
+FR-08,FR,,Site provides contact links and a privacy statement without exposing private data,high,1
+FR-09,FR,,Chosen language persists for the visitor within the browser,low,2
+NFR-01,NFR,,Layout is responsive and has no horizontal scroll at 375 px width,high,1
+NFR-02,NFR,,Usability: single-page navigation reachable in at most one click from any section,medium,1
+NFR-03,NFR,,Accessibility: semantic HTML keyboard focus visible alt text on every image and correct html lang,high,1
+NFR-04,NFR,,Privacy: no phone home address grades documents or private photos are published,high,1
+NFR-05,NFR,,Security: served over HTTPS only with no secrets in the repository and no insecure assets,high,1
+NFR-06,NFR,,Performance: page weight under 200 KB without external requests,medium,2
+NFR-07,NFR,,Maintainability: translations kept in one dictionary with identical keys per language,medium,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian so that I understand it fully,high,1
+US-02,US,FR-01,As a Kazakh-speaking visitor I want to switch to Kazakh from any section so that I do not get lost,high,1
+US-03,US,FR-03,As a recruiter I want to see the education details quickly so that I can assess the background,high,1
+US-04,US,FR-08,As a visitor I want a safe way to contact the owner so that I can reach out without private data being exposed,high,1
+US-05,US,NFR-01,As a mobile visitor I want the page to fit my screen so that I can read without sideways scrolling,high,1
+US-06,US,FR-09,As a returning visitor I want my language remembered so that I do not choose it again,low,2
+US-07,US,NFR-03,As a keyboard user I want visible focus and a skip link so that I can navigate without a mouse,medium,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text is Russian and html lang is ru",high,1
+AC-02,AC,US-02,"Given any section, When I select KK, Then the same section remains in view in Kazakh and html lang is kk",high,1
+AC-03,AC,US-03,"Given the home page, When I open the Education section, Then KBTU major and previous school are shown",high,1
+AC-04,AC,US-04,"Given the Contact section, When I read it, Then a public contact link is shown and no phone or address appears",high,1
+AC-05,AC,US-05,"Given a 375 px wide screen, When I load the page, Then there is no horizontal scrolling",high,1
+AC-06,AC,US-06,"Given I selected KK, When I reload the page, Then the site opens in Kazakh",low,2
+AC-07,AC,US-07,"Given I press Tab on load, When the first element is focused, Then a visible skip link jumps to main content",medium,2
+AC-08,AC,US-01,"Given the deployed site, When I open it by HTTPS, Then no http asset or broken link is loaded",high,1

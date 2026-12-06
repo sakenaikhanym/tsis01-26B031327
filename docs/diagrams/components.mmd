@@ -1,0 +1,8 @@
+flowchart TB
+  subgraph Browser
+    HTML[index.html: semantic sections + data-section] --> APP[app.js: language, menu]
+    APP --> I18N[i18n.js: kk / ru / en dictionaries]
+    HTML --> CSS[style.css: responsive, dark mode]
+    APP --> LS[(localStorage: lang)]
+  end
+  HOST[InfinityFree htdocs over HTTPS] --> HTML
